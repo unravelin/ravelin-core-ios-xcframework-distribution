@@ -1,18 +1,18 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.5
 import PackageDescription
 let package = Package(
     name: "RavelinCore",
     platforms: [
-        .iOS(.v12)
+        .iOS(.v15)
     ],
     products: [
         .library(
-            name: "RavelinCore", 
+            name: "RavelinCore",
             targets: ["RavelinCore"])
     ],
     targets: [
         .binaryTarget(
-            name: "RavelinCore", 
-            url: "https://ravelin.mycloudrepo.io/public/repositories/core-ios/release/2.0.1/RavelinCore.xcframework.zip",
-            checksum: "1c3f4e309cac4961fb99968648421243fa7ec07a4754a61e69351656d560afc2")
+            name: "RavelinCore",
+            url: "https://ravelin.mycloudrepo.io/public/repositories/core-ios/release/v3.0.0/RavelinCore.xcframework.zip",
+            checksum: "25d962d30f444780daeb6e588d17d15630cc90c00293bff9afa3aeaf7bfd1421")
     ])
